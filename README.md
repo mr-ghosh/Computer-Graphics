@@ -1,6 +1,6 @@
 # Computer-Graphics
 experiment 1-DDA line drawing
-
+'''
 #include <stdio.h>
 #include <graphics.h>
 #include <math.h>
@@ -39,7 +39,7 @@ int main() {
     closegraph();
     return 0;
 }
-
+'''
 
 experiment 2 - Midpoint circle drawing algorithm
 
